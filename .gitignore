@@ -1,0 +1,27 @@
+# Segredos e configurações locais
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Ambientes e caches Python
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Arquivos enviados em tempo de execução
+raiz_digital_backend/uploads/*
+!raiz_digital_backend/uploads/.gitkeep
+
+# Editores e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs e arquivos temporários
+*.log
+*.tmp
